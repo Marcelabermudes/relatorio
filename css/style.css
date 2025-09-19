@@ -1,0 +1,48 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+.formulario {
+    background-color: #BBDCE5;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    box-sizing: border-box;
+
+}
+
+table {
+    width: 100%;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+}
+
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+td,
+th {
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 1em;
+}
+
+th {
+    font-size: 1.8rem;
+    text-transform: uppercase;
+
+}
