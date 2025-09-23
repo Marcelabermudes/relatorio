@@ -1,48 +1,41 @@
-* {
-    margin: 0px;
-    padding: 0px;
+html{
+    font-size: 62.5%; /*Equivale a dizer que a fonte agora é 10 px*/
+    margin: 1rem;
 }
 
-html {
-    font-size: 62.5%;
+body{
+    background-color: #B8EBE9;
 }
 
-.formulario {
-    background-color: #BBDCE5;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 2rem;
-    box-sizing: border-box;
-
-}
-
-table {
-    width: 100%;
-    margin-bottom: 1rem;
-    border: 1px solid #ccc;
+table{
+    border: 0.1rem solid #ccc;
     border-collapse: collapse;
+    margin: 0;
+    width: 100%;
+    table-layout: fixed; /*o padrão é auto, ele não respeita o tamanho definido no width, e a largura da coluna é calculada com base no conteúdo mais largo e inquebrável, cada coluna possuirá um tamanho diferente*/
 }
 
-
-h1 {
-    font-size: 3rem;
-    text-align: center;
-    padding-top: 1rem;
-    padding-bottom: 1rem;
+table caption{
+    font-size: 2rem;
+    margin: 0.5rem 0 0.75rem; /*baixo, esquerda e direita e cima */
 }
 
-td,
-th {
+table tr{
     background-color: #f8f8f8;
-    border: 1px solid #ddd;
-    text-align: center;
+    border: 0.5rem solid #dddd;
+    padding: 0.35rem;
     font-size: 1.5rem;
-    padding: 1em;
 }
 
-th {
-    font-size: 1.8rem;
-    text-transform: uppercase;
+table th,
+table td{
+    padding: 0.5rem;
+    text-align: center;
+    font-size: rem;
+}
 
+table th{
+    font-size: 1.5rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
 }
